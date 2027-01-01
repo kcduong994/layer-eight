@@ -1,0 +1,45 @@
+Layer Eight — The Human Side of Security When Machines Write the Code
+Copyright (c) 2027 Duong Kim Cuong
+
+This repository uses two licenses for two kinds of material.
+
+1. BOOK CONTENT
+   All text, explanations, figures, diagrams, review questions, and the
+   language-learning data (chunks, collocations, sentence builds and their
+   translations in the language/ directory) — that is, every file outside
+   the code/ and tools/ directories — is licensed under the Creative Commons
+   Attribution-NonCommercial-NoDerivatives 4.0 International License
+   (CC BY-NC-ND 4.0).
+
+   You may copy and share the material in unmodified form, provided that:
+   - you credit the author (Duong Kim Cuong) and link to this repository;
+   - you do not use it for commercial purposes;
+   - you do not distribute modified versions.
+
+   Full text: LICENSES/CC-BY-NC-ND-4.0.txt
+   https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+2. SOURCE CODE
+   All files in the code/ and tools/ directories are licensed under the
+   MIT License.
+
+   Full text: LICENSES/MIT.txt
+
+COMMERCIAL USE, TRANSLATIONS AND ADAPTATIONS
+   Printing or selling the book, using it in paid courses or paid training,
+   translating it, or adapting it requires prior written permission from
+   the author.
+
+THIRD-PARTY MATERIAL
+   Facts, figures and events reported by third parties are cited in each
+   chapter and remain the property of their respective owners. Trademarks
+   mentioned in the book belong to their owners.
+
+---------------------------------------------------------------------------
+
+Tóm tắt tiếng Việt
+
+Nội dung sách: CC BY-NC-ND 4.0 — được chia sẻ nguyên bản, phải ghi tên tác
+giả, không dùng thương mại, không phát hành bản chỉnh sửa. Mã nguồn trong
+code/ và tools/: giấy phép MIT. In ấn, bán, dạy có thu phí, dịch hoặc chuyển
+thể (kể cả phần cụm từ và bản dịch trong language/) cần xin phép tác giả bằng văn bản.

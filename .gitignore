@@ -1,0 +1,120 @@
+# =========================================================
+# 1. SECRETS — never commit *(bí mật, không bao giờ đưa lên)*
+# =========================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+id_rsa*
+id_ed25519*
+*.ovpn
+secrets/
+credentials*.json
+
+# =========================================================
+# 2. SECURITY BOOK RULES — no malware samples or executables
+# =========================================================
+samples/
+malware/
+quarantine/
+*.exe
+*.dll
+*.scr
+*.msi
+*.bin
+*.iso
+*.pcap
+*.pcapng
+# Password-protected archives are the usual container for malware samples
+*.rar
+*.7z
+
+# =========================================================
+# 3. OPERATING SYSTEM
+# =========================================================
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+.DS_Store
+
+# =========================================================
+# 4. EDITORS
+# =========================================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+
+# =========================================================
+# 5. NODE.JS / JAVASCRIPT / TYPESCRIPT
+# =========================================================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+.cache/
+coverage/
+
+# =========================================================
+# 6. PYTHON
+# =========================================================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# =========================================================
+# 7. C# / .NET
+# =========================================================
+bin/
+obj/
+*.user
+.vs/
+
+# =========================================================
+# 8. C / C++
+# =========================================================
+*.o
+*.obj
+*.out
+*.a
+*.lib
+*.so
+*.pdb
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
+# =========================================================
+# 9. MATLAB
+# =========================================================
+*.asv
+*.mex*
+slprj/
+
+# =========================================================
+# 10. DATABASES & LOGS
+# =========================================================
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.log
+logs/
+
+# =========================================================
+# 11. BOOK EXPORTS — build locally, publish through releases
+# =========================================================
+exports/
